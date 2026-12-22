@@ -1,0 +1,511 @@
+sinif,marka,model,stanford_egitim,dvm_egitim,test
+0,AM General,Hummer,45,0,44
+1,Abarth,595,0,102,25
+2,Acura,Integra Type R,45,0,44
+3,Acura,Rl,32,0,32
+4,Acura,Tl,85,0,85
+5,Acura,Tsx,41,0,40
+6,Acura,Zdx,39,0,39
+7,Alfa Romeo,Giulia,0,49,12
+8,Alfa Romeo,Giulietta,0,99,25
+9,Alfa Romeo,MiTo,0,115,29
+10,Aston Martin,V8 Vantage,86,0,86
+11,Aston Martin,Virage,71,0,71
+12,Audi,100,84,0,82
+13,Audi,A1,0,425,107
+14,Audi,A3,0,612,153
+15,Audi,A3 Cabriolet,0,219,55
+16,Audi,A4,0,343,86
+17,Audi,A4 Allroad,0,54,13
+18,Audi,A4 Avant,0,281,70
+19,Audi,A4 Cabriolet,0,79,20
+20,Audi,A5,41,242,101
+21,Audi,A5 Cabriolet,0,280,70
+22,Audi,A6,0,53,13
+23,Audi,A6 Allroad,0,58,15
+24,Audi,A6 Avant,0,314,78
+25,Audi,A6 Saloon,0,440,110
+26,Audi,A7,0,194,48
+27,Audi,A8,0,154,38
+28,Audi,Q2,0,152,38
+29,Audi,Q3,0,519,130
+30,Audi,Q5,0,430,108
+31,Audi,Q7,0,362,90
+32,Audi,R8,43,43,54
+33,Audi,RS3,0,90,23
+34,Audi,RS4 Avant,0,32,8
+35,Audi,RS5,0,86,21
+36,Audi,RS6 Avant,0,78,20
+37,Audi,Rs 4,37,0,36
+38,Audi,S1,0,38,9
+39,Audi,S3,0,153,38
+40,Audi,S4,85,44,95
+41,Audi,S5,85,204,135
+42,Audi,S6,46,0,46
+43,Audi,SQ5,0,119,30
+44,Audi,TT,41,330,122
+45,Audi,TT RS,40,26,46
+46,Audi,TTS,43,117,71
+47,Audi,V8,44,0,43
+48,BMW,1 Series,77,518,205
+49,BMW,2 Series,0,209,52
+50,BMW,2 Series Active Tourer,0,110,28
+51,BMW,2 Series Gran Tourer,0,58,14
+52,BMW,3 Series,85,361,174
+53,BMW,3 Series Gran Turismo,0,53,13
+54,BMW,4 Series,0,42,10
+55,BMW,4 Series Gran Coupe,0,118,30
+56,BMW,5 Series,34,299,109
+57,BMW,5 Series Gran Turismo,0,54,13
+58,BMW,6 Series,44,0,44
+59,BMW,6 Series Gran Coupe,0,65,16
+60,BMW,7 Series,0,142,35
+61,BMW,M2,0,44,11
+62,BMW,M3,45,127,76
+63,BMW,M4,0,126,31
+64,BMW,M5,41,50,54
+65,BMW,M6,40,5,42
+66,BMW,X1,0,189,47
+67,BMW,X3,39,380,133
+68,BMW,X4,0,69,17
+69,BMW,X5,42,1024,297
+70,BMW,X6,42,308,119
+71,BMW,Z4,41,187,87
+72,BMW,i3,0,118,30
+73,BMW,i8,0,50,13
+74,Bentley,Arnage,39,10,41
+75,Bentley,Bentayga,0,37,9
+76,Bentley,Continental,118,270,184
+77,Bentley,Flying Spur,45,18,49
+78,Bentley,Mulsanne,36,12,38
+79,Bugatti,Veyron,77,2,75
+80,Buick,Enclave,42,0,42
+81,Buick,Rainier,43,0,42
+82,Buick,Regal Gs,35,0,35
+83,Buick,Verano,38,0,37
+84,Cadillac,Cts-V,43,0,43
+85,Cadillac,Escalade,45,1,44
+86,Cadillac,Srx,41,0,41
+87,Chevrolet,Avalanche,45,0,45
+88,Chevrolet,Camaro,45,1,44
+89,Chevrolet,Captiva,0,37,9
+90,Chevrolet,Cobalt Ss,42,0,41
+91,Chevrolet,Corvette,125,3,122
+92,Chevrolet,Express,35,0,35
+93,Chevrolet,Express Cargo,30,0,29
+94,Chevrolet,Hhr Ss,37,0,36
+95,Chevrolet,Impala,43,0,43
+96,Chevrolet,Malibu,45,0,44
+97,Chevrolet,Malibu Hybrid,39,0,38
+98,Chevrolet,Monte Carlo,45,0,45
+99,Chevrolet,Silverado 1500,88,0,87
+100,Chevrolet,Silverado 1500 Classic,43,0,42
+101,Chevrolet,Silverado 1500 Hybrid,40,0,40
+102,Chevrolet,Silverado 2500hd,38,0,38
+103,Chevrolet,Sonic,44,0,44
+104,Chevrolet,Spark,0,62,15
+105,Chevrolet,Tahoe Hybrid,37,0,37
+106,Chevrolet,Trailblazer Ss,40,0,40
+107,Chevrolet,Traverse,44,0,44
+108,Chrysler,300C,49,23,54
+109,Chrysler,Aspen,44,0,43
+110,Chrysler,Crossfire,43,14,47
+111,Chrysler,PT Cruiser,45,12,48
+112,Chrysler,Sebring,41,4,40
+113,Chrysler,Town And Country,38,0,37
+114,Citroen,Berlingo,0,81,20
+115,Citroen,Berlingo Multispace,0,43,11
+116,Citroen,C1,0,74,18
+117,Citroen,C2,0,86,21
+118,Citroen,C3,0,435,109
+119,Citroen,C3 Aircross,0,149,37
+120,Citroen,C3 Picasso,0,154,38
+121,Citroen,C4,0,335,84
+122,Citroen,C4 Cactus,0,150,37
+123,Citroen,C4 Picasso,0,113,28
+124,Citroen,C5,0,86,22
+125,Citroen,DS3,0,294,73
+126,Citroen,DS3 Cabrio,0,59,15
+127,Citroen,DS4,0,142,35
+128,Citroen,DS5,0,42,11
+129,Citroen,Grand C4 Picasso,0,422,105
+130,Citroen,Xsara Picasso,0,63,16
+131,DS,3,0,107,27
+132,DS,4,0,38,9
+133,Dacia,Duster,0,198,50
+134,Dacia,Sandero,0,79,20
+135,Dacia,Sandero Stepway,0,190,48
+136,Daewoo,Nubira,45,0,45
+137,Dodge,C/V Cargo,41,0,41
+138,Dodge,Caliber,83,20,87
+139,Dodge,Caravan,44,0,43
+140,Dodge,Challenger,39,1,39
+141,Dodge,Charger,41,0,41
+142,Dodge,Charger Srt-8,42,0,42
+143,Dodge,Dakota,80,0,79
+144,Dodge,Durango,90,0,88
+145,Dodge,Journey,44,2,44
+146,Dodge,Magnum,40,0,40
+147,Dodge,Ram Pickup 3500,87,0,86
+148,Dodge,Sprinter Cargo,40,0,39
+149,Eagle,Talon,46,0,46
+150,Ferrari,458,83,45,92
+151,Ferrari,488,0,35,9
+152,Ferrari,California,39,26,45
+153,Ferrari,FF,42,8,44
+154,Fiat,124 Spider,0,32,8
+155,Fiat,500,62,837,269
+156,Fiat,500C,0,139,35
+157,Fiat,500L,0,128,32
+158,Fiat,500X,0,126,31
+159,Fiat,Bravo,0,37,9
+160,Fiat,Doblo,0,37,9
+161,Fiat,Grande Punto,0,166,42
+162,Fiat,Panda,0,114,28
+163,Fiat,Punto,0,63,16
+164,Fiat,Punto Evo,0,102,25
+165,Fiat,Tipo,0,38,9
+166,Fisker,Karma,44,0,43
+167,Ford,B-Max,0,304,76
+168,Ford,C-Max,0,454,113
+169,Ford,E-Series,38,0,37
+170,Ford,EcoSport,0,279,70
+171,Ford,Edge,43,85,64
+172,Ford,Expedition El,45,0,44
+173,Ford,F-150,88,0,87
+174,Ford,F-450 Super Duty,42,0,41
+175,Ford,Fiesta,43,1323,373
+176,Ford,Focus,45,1427,402
+177,Ford,Focus C-Max,0,110,28
+178,Ford,Focus CC,0,41,10
+179,Ford,Freestar,44,0,44
+180,Ford,Fusion,0,102,25
+181,Ford,GT,45,3,45
+182,Ford,Galaxy,0,239,60
+183,Ford,Grand C-Max,0,111,28
+184,Ford,Ka,0,682,170
+185,Ford,Ka+,0,174,44
+186,Ford,Kuga,0,775,194
+187,Ford,Mondeo,0,949,237
+188,Ford,Mustang,45,102,69
+189,Ford,Ranger,42,166,83
+190,Ford,S-Max,0,354,88
+191,Ford,Transit Custom,0,38,10
+192,GMC,Acadia,45,0,44
+193,GMC,Canyon,40,0,40
+194,GMC,Savana,68,0,68
+195,GMC,Terrain,42,0,41
+196,GMC,Yukon Hybrid,43,0,42
+197,Geo,Metro,45,0,44
+198,Honda,Accord,78,77,96
+199,Honda,CR-V,0,623,156
+200,Honda,Civic,0,272,68
+201,Honda,FR-V,0,36,9
+202,Honda,HR-V,0,137,34
+203,Honda,Insight,0,39,10
+204,Honda,Jazz,0,306,76
+205,Honda,Odyssey,83,1,83
+206,Hummer,H2 Sut,44,0,43
+207,Hummer,H3,39,1,39
+208,Hyundai,Accent,24,1,24
+209,Hyundai,Azera,42,0,42
+210,Hyundai,Elantra,42,1,42
+211,Hyundai,Elantra Touring,43,0,42
+212,Hyundai,Genesis,44,0,43
+213,Hyundai,Getz,0,98,25
+214,Hyundai,Ioniq,0,55,14
+215,Hyundai,Kona,0,74,18
+216,Hyundai,Santa Fe,42,188,89
+217,Hyundai,Sonata,74,1,72
+218,Hyundai,Tucson,44,135,77
+219,Hyundai,Veloster,41,26,47
+220,Hyundai,Veracruz,42,0,41
+221,Hyundai,i10,0,337,84
+222,Hyundai,i20,0,267,67
+223,Hyundai,i30,0,338,84
+224,Hyundai,i40,0,123,31
+225,Hyundai,i800,0,37,9
+226,Hyundai,ix20,0,125,31
+227,Hyundai,ix35,0,112,28
+228,Infiniti,G Ipl,34,0,34
+229,Infiniti,Q30,0,44,11
+230,Infiniti,Q50,0,40,10
+231,Infiniti,Qx56,33,0,32
+232,Isuzu,Ascender,40,0,40
+233,Isuzu,D-Max,0,173,43
+234,Jaguar,E-PACE,0,45,11
+235,Jaguar,F-PACE,0,253,63
+236,Jaguar,F-Type,0,211,53
+237,Jaguar,S-Type,0,149,37
+238,Jaguar,X-Type,0,341,85
+239,Jaguar,XE,0,436,109
+240,Jaguar,XF,0,639,160
+241,Jaguar,XJ,0,249,62
+242,Jaguar,XK,0,59,15
+243,Jaguar,XK8,0,32,8
+244,Jaguar,XKR,47,52,59
+245,Jeep,Cherokee,0,62,16
+246,Jeep,Compass,43,37,51
+247,Jeep,Grand Cherokee,45,74,64
+248,Jeep,Liberty,45,0,44
+249,Jeep,Patriot,44,13,47
+250,Jeep,Renegade,0,184,46
+251,Jeep,Wrangler,43,14,47
+252,Kia,'Cee''d',0,360,90
+253,Kia,'Pro_Cee''d',0,122,30
+254,Kia,Carens,0,130,33
+255,Kia,Niro,0,96,24
+256,Kia,Optima,0,121,30
+257,Kia,Picanto,0,304,76
+258,Kia,Rio,0,304,76
+259,Kia,Sedona,0,34,8
+260,Kia,Sorento,0,168,42
+261,Kia,Soul,0,179,45
+262,Kia,Sportage,0,266,66
+263,Kia,Stonic,0,56,14
+264,Kia,Venga,0,240,60
+265,Lamborghini,Aventador,42,43,54
+266,Lamborghini,Diablo,44,0,44
+267,Lamborghini,Gallardo,36,20,40
+268,Lamborghini,Huracan,0,41,10
+269,Lamborghini,Reventon,35,0,36
+270,Land Rover,Discovery,0,197,49
+271,Land Rover,Discovery 3,0,65,16
+272,Land Rover,Discovery 4,0,352,88
+273,Land Rover,Discovery Sport,0,114,29
+274,Land Rover,Freelander,0,103,26
+275,Land Rover,Freelander 2,43,319,122
+276,Land Rover,Range Rover,43,680,212
+277,Land Rover,Range Rover Evoque,0,88,22
+278,Land Rover,Range Rover Sport,0,272,68
+279,Land Rover,Range Rover Velar,0,150,37
+280,Lexus,GS 300,0,38,10
+281,Lexus,IS 220d,0,71,18
+282,Lexus,IS 250,0,95,24
+283,Lexus,IS 300,0,152,38
+284,Lexus,NX 300h,0,128,32
+285,Lexus,RX 400h,0,57,14
+286,Lexus,RX 450h,0,189,47
+287,Lincoln,Town Car,39,0,39
+288,MG,MG3,0,114,29
+289,MG,TF,0,60,15
+290,MINI,Clubman,0,82,20
+291,MINI,Convertible,0,219,55
+292,MINI,Countryman,0,83,21
+293,MINI,Coupe,0,81,20
+294,MINI,Hatch,0,294,73
+295,MINI,Paceman,0,154,38
+296,MINI,Roadster,36,83,57
+297,Maserati,Ghibli,0,87,22
+298,Maserati,Granturismo,0,34,9
+299,Maserati,Levante,0,39,10
+300,Maybach,Landaulet,28,0,29
+301,Mazda,CX-3,0,175,44
+302,Mazda,CX-5,0,308,77
+303,Mazda,MX-5 RF,0,35,9
+304,Mazda,Mazda2,0,310,77
+305,Mazda,Mazda3,0,547,137
+306,Mazda,Mazda5,0,92,23
+307,Mazda,Mazda6,0,458,114
+308,Mazda,Tribute,36,1,36
+309,McLaren,12C,44,16,48
+310,Mercedes-Benz,300-Class,48,0,48
+311,Mercedes-Benz,A Class,0,233,58
+312,Mercedes-Benz,Amg Gt,0,32,8
+313,Mercedes-Benz,B Class,0,202,50
+314,Mercedes-Benz,C Class,46,325,126
+315,Mercedes-Benz,CL,0,34,8
+316,Mercedes-Benz,CLA Class,0,141,35
+317,Mercedes-Benz,CLC Class,0,62,15
+318,Mercedes-Benz,CLK,0,81,20
+319,Mercedes-Benz,CLS,0,106,26
+320,Mercedes-Benz,E Class,44,290,115
+321,Mercedes-Benz,GLA Class,0,126,31
+322,Mercedes-Benz,GLC Class,0,122,30
+323,Mercedes-Benz,GLE Class,0,128,32
+324,Mercedes-Benz,M Class,0,141,35
+325,Mercedes-Benz,S Class,45,155,83
+326,Mercedes-Benz,SL Class,37,111,64
+327,Mercedes-Benz,SLC,0,33,8
+328,Mercedes-Benz,SLK,0,117,29
+329,Mercedes-Benz,Sprinter,41,4,41
+330,Mitsubishi,ASX,0,161,40
+331,Mitsubishi,Colt,0,82,21
+332,Mitsubishi,Eclipse Cross,0,60,15
+333,Mitsubishi,L200,0,308,77
+334,Mitsubishi,Lancer,48,34,55
+335,Mitsubishi,Mirage,0,102,26
+336,Mitsubishi,Outlander,0,142,36
+337,Mitsubishi,Shogun,0,65,16
+338,Nissan,240sx,46,0,46
+339,Nissan,Elgrand,0,37,9
+340,Nissan,GT-R,0,46,12
+341,Nissan,Juke,44,1050,307
+342,Nissan,Leaf,42,190,89
+343,Nissan,Micra,0,639,160
+344,Nissan,Navara,0,249,62
+345,Nissan,Note,0,262,66
+346,Nissan,Nv Passenger,39,0,38
+347,Nissan,Pulsar,0,215,54
+348,Nissan,Qashqai,0,763,191
+349,Nissan,Qashqai+2,0,88,22
+350,Nissan,X-Trail,0,373,94
+351,Opel,ADAM,0,289,72
+352,Opel,Agila,0,86,22
+353,Opel,Antara,0,99,25
+354,Opel,Astra,0,975,244
+355,Opel,Astra GTC,0,239,60
+356,Opel,Corsa,0,1764,441
+357,Opel,Crossland X,0,97,24
+358,Opel,Grandland X,0,70,18
+359,Opel,Insignia,0,610,153
+360,Opel,Meriva,0,462,116
+361,Opel,Mokka,0,244,61
+362,Opel,Mokka X,0,101,25
+363,Opel,Tigra,0,34,9
+364,Opel,Vectra,0,37,9
+365,Opel,Viva,0,344,86
+366,Opel,Vivaro,0,64,16
+367,Opel,Zafira,0,373,93
+368,Opel,Zafira Tourer,0,235,59
+369,Peugeot,107,0,346,87
+370,Peugeot,108,0,198,49
+371,Peugeot,2008,0,301,75
+372,Peugeot,206,0,58,15
+373,Peugeot,206 CC,0,38,9
+374,Peugeot,207,0,255,64
+375,Peugeot,207 CC,0,111,28
+376,Peugeot,207 SW,0,38,10
+377,Peugeot,208,0,410,102
+378,Peugeot,3008,0,276,69
+379,Peugeot,308,0,250,62
+380,Peugeot,308 CC,0,54,14
+381,Peugeot,308 SW,0,202,51
+382,Peugeot,5008,0,112,28
+383,Peugeot,508,0,106,26
+384,Peugeot,508 SW,0,128,32
+385,Peugeot,Partner Tepee,0,75,19
+386,Peugeot,RCZ,0,201,50
+387,Plymouth,Neon,44,0,44
+388,Porsche,718 Boxster,0,32,8
+389,Porsche,718 Cayman,0,54,14
+390,Porsche,911,0,501,125
+391,Porsche,Boxster,0,222,56
+392,Porsche,Cayenne,0,188,47
+393,Porsche,Cayman,0,186,46
+394,Porsche,Macan,0,166,41
+395,Porsche,Panamera,44,187,90
+396,Renault,Captur,0,192,48
+397,Renault,Clio,0,673,169
+398,Renault,Grand Modus,0,32,8
+399,Renault,Grand Scenic,0,42,10
+400,Renault,Kadjar,0,198,50
+401,Renault,Koleos,0,50,13
+402,Renault,Laguna,0,79,20
+403,Renault,Megane,0,373,93
+404,Renault,Modus,0,32,8
+405,Renault,Scenic,0,305,77
+406,Renault,Twingo,0,259,65
+407,Renault,Zoe,0,83,21
+408,Rolls-Royce,Ghost,39,5,38
+409,Rolls-Royce,Phantom,75,12,77
+410,Rover,75,0,42,11
+411,SEAT,Alhambra,0,144,36
+412,SEAT,Altea,0,75,19
+413,SEAT,Arona,0,57,14
+414,SEAT,Ateca,0,62,15
+415,SEAT,Exeo,0,41,10
+416,SEAT,Ibiza,0,259,65
+417,SEAT,Leon,0,222,56
+418,SEAT,Mii,0,145,36
+419,Saab,09-Mar,0,214,54
+420,Saab,09-May,0,62,15
+421,Scion,Xd,42,0,41
+422,Skoda,Citigo,0,406,102
+423,Skoda,Fabia,0,326,82
+424,Skoda,Karoq,0,58,15
+425,Skoda,Kodiaq,0,78,20
+426,Skoda,Octavia,0,222,56
+427,Skoda,Rapid,0,90,22
+428,Skoda,Rapid Spaceback,0,138,35
+429,Skoda,Roomster,0,65,16
+430,Skoda,Superb,0,469,117
+431,Skoda,Yeti,0,158,40
+432,Smart,forfour,0,105,26
+433,Smart,fortwo,40,128,72
+434,Spyker,C8,88,0,87
+435,Ssangyong,Korando,0,72,18
+436,Ssangyong,Rexton,0,36,9
+437,Ssangyong,Tivoli,0,90,22
+438,Subaru,Forester,0,77,19
+439,Subaru,Impreza,0,150,38
+440,Subaru,Outback,0,50,13
+441,Subaru,XV,0,82,20
+442,Suzuki,Aerio,38,0,38
+443,Suzuki,Alto,0,101,25
+444,Suzuki,Baleno,0,77,19
+445,Suzuki,Celerio,0,176,44
+446,Suzuki,Grand Vitara,0,90,23
+447,Suzuki,Kizashi,46,0,46
+448,Suzuki,SX4,83,45,93
+449,Suzuki,SX4 S-Cross,0,70,18
+450,Suzuki,Splash,0,38,10
+451,Suzuki,Swift,0,38,10
+452,Suzuki,Vitara,0,212,53
+453,Tesla,Model S,39,14,42
+454,Toyota,4runner,41,0,40
+455,Toyota,AYGO,0,270,67
+456,Toyota,Auris,0,501,125
+457,Toyota,Avensis,0,254,63
+458,Toyota,C-HR,0,87,22
+459,Toyota,Camry,44,1,43
+460,Toyota,Corolla,44,30,50
+461,Toyota,Corolla Verso,0,86,22
+462,Toyota,GT86,0,32,8
+463,Toyota,Hilux,0,209,52
+464,Toyota,Land Cruiser,0,95,24
+465,Toyota,Prius,0,272,68
+466,Toyota,Prius+,0,34,9
+467,Toyota,RAV4,0,153,38
+468,Toyota,Sequoia,39,0,38
+469,Toyota,Verso,0,239,60
+470,Toyota,Yaris,0,460,115
+471,Toyota,iQ,0,70,17
+472,Volkswagen,Amarok,0,85,21
+473,Volkswagen,Arteon,0,42,10
+474,Volkswagen,Beetle,43,378,137
+475,Volkswagen,CC,0,290,72
+476,Volkswagen,Caddy Maxi,0,62,16
+477,Volkswagen,Eos,0,77,19
+478,Volkswagen,Fox,0,103,26
+479,Volkswagen,Golf,89,882,309
+480,Volkswagen,Golf Plus,0,66,16
+481,Volkswagen,Golf SV,0,142,36
+482,Volkswagen,Jetta,0,74,18
+483,Volkswagen,Passat,0,555,139
+484,Volkswagen,Polo,0,284,71
+485,Volkswagen,Scirocco,0,373,93
+486,Volkswagen,Sharan,0,175,44
+487,Volkswagen,T-Roc,0,86,22
+488,Volkswagen,Tiguan,0,326,82
+489,Volkswagen,Tiguan Allspace,0,49,12
+490,Volkswagen,Touareg,0,202,51
+491,Volkswagen,Touran,0,483,121
+492,Volkswagen,Transporter,0,70,17
+493,Volkswagen,Transporter Shuttle,0,44,11
+494,Volkswagen,up!,0,358,89
+495,Volvo,240,46,0,45
+496,Volvo,C30,42,208,93
+497,Volvo,C70,0,74,19
+498,Volvo,S40,0,180,45
+499,Volvo,S60,0,132,33
+500,Volvo,S80,0,43,11
+501,Volvo,S90,0,76,19
+502,Volvo,V40,0,174,44
+503,Volvo,V40 Cross Country,0,220,55
+504,Volvo,V50,0,162,40
+505,Volvo,V60,0,215,54
+506,Volvo,V70,0,208,52
+507,Volvo,XC60,0,331,83
+508,Volvo,XC70,0,62,16
+509,Volvo,XC90,43,273,111

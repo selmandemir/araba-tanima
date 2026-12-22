@@ -1,0 +1,27 @@
+﻿FOTOĞRAFTAN ARABA TANIMA - ÇALIŞTIRMA
+Selman Demir
+
+1) HAZIR MODELLE DENEME (veri seti gerekmez)
+
+Python 3 kurulu olmalıdır. Bu klasörde komut satırı açılıp sırasıyla şu komutlar yazılır:
+
+    pip install torch torchvision numpy pillow
+    python birlesik/tani.py ornek/clio.jpg ornek/captiva.jpg
+
+Başka bir fotoğraf denemek için dosyanın yolu yazılır:
+
+    python birlesik/tani.py fotograf.jpg
+
+Program en olası 5 arabayı ve 3 yılı olasılıklarıyla yazar.
+İlk çalıştırmada arabayı arka plandan ayıran hazır Mask R-CNN modeli
+internetten bir kez indirilir (yaklaşık 180 MB).
+Ekran kartı zorunlu değildir; NVIDIA ekran kartı yoksa işlemci kullanılır.
+
+2) EĞİTİM VE TESTLERİ YENİDEN YAPMA
+
+Bunun için veri setleri ve NVIDIA ekran kartı gerekir.
+Çalıştırma sırası README.md dosyasındadır.
+
+Veri setleri:
+    Stanford Cars : https://huggingface.co/datasets/tanganke/stanford_cars
+    DVM-CAR       : https://huggingface.co/datasets/multabench/extended-img-reg-dvm-car

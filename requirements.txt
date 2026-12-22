@@ -1,0 +1,8 @@
+torch==2.16.0
+torchvision==0.29.2
+numpy
+pillow
+scikit-learn
+scikit-image
+matplotlib
+polars

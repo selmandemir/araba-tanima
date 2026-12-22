@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+veri/train/
+veri/test/
+onbellek/
+modeller/*_ara*
+sonuclar/*_ara.json
+veri_dvm/
+~$*
